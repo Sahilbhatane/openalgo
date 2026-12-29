@@ -1,189 +1,189 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T10:10:34.072629",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T09:53:46.819526",
   "market_regime": "NORMAL",
   "picks": [
     {
-      "symbol": "SBIN",
-      "volatility_score": 0.7574424321296562,
-      "trend_score": 0.45394896536990714,
-      "volume_score": 0.8823123196867202,
-      "rsi": 58.217185902504674,
-      "atr_pct": 1.3350440994677233,
-      "composite": 0.7163423471245571
-    },
-    {
       "symbol": "MARUTI",
-      "volatility_score": 0.8776194620050786,
-      "trend_score": 0.3649301866506649,
-      "volume_score": 0.7221084536594932,
-      "rsi": 45.14728280411134,
-      "atr_pct": 2.9766502150559035,
-      "composite": 0.6616082760605203
+      "volatility_score": 0.8263463427400437,
+      "trend_score": 0.7228344568088942,
+      "volume_score": 0.8850059850288736,
+      "rsi": 37.09924583314535,
+      "atr_pct": 3.4270059848392775,
+      "composite": 0.8187566338762309
     },
     {
-      "symbol": "BAJFINANCE",
-      "volatility_score": 0.4991980536438977,
-      "trend_score": 0.6667741388262567,
-      "volume_score": 0.7675960616191266,
-      "rsi": 45.545434988897874,
-      "atr_pct": 1.0221470070550431,
-      "composite": 0.656830082388697
-    },
-    {
-      "symbol": "RELIANCE",
-      "volatility_score": 0.8074110656893734,
-      "trend_score": 0.3027656253187708,
-      "volume_score": 0.7282709854613811,
-      "rsi": 30.66118319472539,
-      "atr_pct": 1.3424911352481386,
-      "composite": 0.6243614014869957
+      "symbol": "HINDUNILVR",
+      "volatility_score": 0.8365052099709833,
+      "trend_score": 0.4924572867507934,
+      "volume_score": 0.9487194835296004,
+      "rsi": 35.54811718391726,
+      "atr_pct": 1.7449955050107882,
+      "composite": 0.7781765424283733
     },
     {
       "symbol": "LT",
-      "volatility_score": 0.39707321247564453,
-      "trend_score": 0.7299469253263486,
-      "volume_score": 0.6794946701105908,
-      "rsi": 52.088167753026696,
-      "atr_pct": 1.9935833083379075,
-      "composite": 0.6099039093848343
+      "volatility_score": 0.8733702775730876,
+      "trend_score": 0.41888178128794606,
+      "volume_score": 0.9264429107817577,
+      "rsi": 53.08732190934554,
+      "atr_pct": 2.8074491181360424,
+      "composite": 0.7582527819710132
+    },
+    {
+      "symbol": "RELIANCE",
+      "volatility_score": 0.7514876408681386,
+      "trend_score": 0.6871668667873492,
+      "volume_score": 0.6506967384783291,
+      "rsi": 41.46786803371731,
+      "atr_pct": 1.5377554005383107,
+      "composite": 0.6918750476879779
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "volatility_score": 0.587891707224008,
+      "trend_score": 0.5150734142151765,
+      "volume_score": 0.8563870699828754,
+      "rsi": 37.17842286354537,
+      "atr_pct": 1.0468192439724828,
+      "composite": 0.6734443644249055
     }
   ],
   "all_scores": [
     {
-      "symbol": "SBIN",
-      "volatility_score": 0.7574424321296562,
-      "trend_score": 0.45394896536990714,
-      "volume_score": 0.8823123196867202,
-      "rsi": 58.217185902504674,
-      "atr_pct": 1.3350440994677233,
-      "composite": 0.7163423471245571
-    },
-    {
       "symbol": "MARUTI",
-      "volatility_score": 0.8776194620050786,
-      "trend_score": 0.3649301866506649,
-      "volume_score": 0.7221084536594932,
-      "rsi": 45.14728280411134,
-      "atr_pct": 2.9766502150559035,
-      "composite": 0.6616082760605203
-    },
-    {
-      "symbol": "BAJFINANCE",
-      "volatility_score": 0.4991980536438977,
-      "trend_score": 0.6667741388262567,
-      "volume_score": 0.7675960616191266,
-      "rsi": 45.545434988897874,
-      "atr_pct": 1.0221470070550431,
-      "composite": 0.656830082388697
-    },
-    {
-      "symbol": "RELIANCE",
-      "volatility_score": 0.8074110656893734,
-      "trend_score": 0.3027656253187708,
-      "volume_score": 0.7282709854613811,
-      "rsi": 30.66118319472539,
-      "atr_pct": 1.3424911352481386,
-      "composite": 0.6243614014869957
-    },
-    {
-      "symbol": "LT",
-      "volatility_score": 0.39707321247564453,
-      "trend_score": 0.7299469253263486,
-      "volume_score": 0.6794946701105908,
-      "rsi": 52.088167753026696,
-      "atr_pct": 1.9935833083379075,
-      "composite": 0.6099039093848343
+      "volatility_score": 0.8263463427400437,
+      "trend_score": 0.7228344568088942,
+      "volume_score": 0.8850059850288736,
+      "rsi": 37.09924583314535,
+      "atr_pct": 3.4270059848392775,
+      "composite": 0.8187566338762309
     },
     {
       "symbol": "HINDUNILVR",
-      "volatility_score": 0.567836350270273,
-      "trend_score": 0.2096076465990461,
-      "volume_score": 0.8084293934679507,
-      "rsi": 64.12043703154313,
-      "atr_pct": 1.6894624047975741,
-      "composite": 0.556604956447976
+      "volatility_score": 0.8365052099709833,
+      "trend_score": 0.4924572867507934,
+      "volume_score": 0.9487194835296004,
+      "rsi": 35.54811718391726,
+      "atr_pct": 1.7449955050107882,
+      "composite": 0.7781765424283733
     },
     {
-      "symbol": "INFY",
-      "volatility_score": 0.5792321390605151,
-      "trend_score": 0.5222436845219525,
-      "volume_score": 0.5568122054104253,
-      "rsi": 38.43792289180436,
-      "atr_pct": 3.0359431161263695,
-      "composite": 0.5531676292389104
+      "symbol": "LT",
+      "volatility_score": 0.8733702775730876,
+      "trend_score": 0.41888178128794606,
+      "volume_score": 0.9264429107817577,
+      "rsi": 53.08732190934554,
+      "atr_pct": 2.8074491181360424,
+      "composite": 0.7582527819710132
     },
     {
-      "symbol": "TITAN",
-      "volatility_score": 0.3190575568017919,
-      "trend_score": 0.7275605110367716,
-      "volume_score": 0.5818247151315763,
-      "rsi": 53.24032165709045,
-      "atr_pct": 2.4803129698174136,
-      "composite": 0.5467153064041995
+      "symbol": "RELIANCE",
+      "volatility_score": 0.7514876408681386,
+      "trend_score": 0.6871668667873492,
+      "volume_score": 0.6506967384783291,
+      "rsi": 41.46786803371731,
+      "atr_pct": 1.5377554005383107,
+      "composite": 0.6918750476879779
     },
     {
       "symbol": "KOTAKBANK",
-      "volatility_score": 0.7809246729345221,
-      "trend_score": 0.23076160629210055,
-      "volume_score": 0.5117392017085408,
-      "rsi": 45.00908348141892,
-      "atr_pct": 1.9104185262135647,
-      "composite": 0.5082015644514031
-    },
-    {
-      "symbol": "AXISBANK",
-      "volatility_score": 0.7292389316894097,
-      "trend_score": 0.3982205170688764,
-      "volume_score": 0.4237381588684212,
-      "rsi": 47.7490121655221,
-      "atr_pct": 2.8423739321850867,
-      "composite": 0.5077330981748542
-    },
-    {
-      "symbol": "TCS",
-      "volatility_score": 0.3785010355459514,
-      "trend_score": 0.45265172633086237,
-      "volume_score": 0.5952527102808511,
-      "rsi": 48.67433107064227,
-      "atr_pct": 2.407310915184037,
-      "composite": 0.48744691267538454
-    },
-    {
-      "symbol": "ITC",
-      "volatility_score": 0.3422549406627513,
-      "trend_score": 0.3429182056431658,
-      "volume_score": 0.660328654075399,
-      "rsi": 61.498573572087466,
-      "atr_pct": 1.5560642328370056,
-      "composite": 0.4696834055219347
-    },
-    {
-      "symbol": "BHARTIARTL",
-      "volatility_score": 0.42000630203716127,
-      "trend_score": 0.5759161816926754,
-      "volume_score": 0.4091472321984361,
-      "rsi": 32.51754337277687,
-      "atr_pct": 1.5529641867226798,
-      "composite": 0.46243563799832543
-    },
-    {
-      "symbol": "HDFCBANK",
-      "volatility_score": 0.5012832706433193,
-      "trend_score": 0.351967472338813,
-      "volume_score": 0.4881415165106655,
-      "rsi": 42.4899332389361,
-      "atr_pct": 2.037016668997305,
-      "composite": 0.45123182949890595
+      "volatility_score": 0.587891707224008,
+      "trend_score": 0.5150734142151765,
+      "volume_score": 0.8563870699828754,
+      "rsi": 37.17842286354537,
+      "atr_pct": 1.0468192439724828,
+      "composite": 0.6734443644249055
     },
     {
       "symbol": "ICICIBANK",
-      "volatility_score": 0.32877688361343516,
-      "trend_score": 0.30090736568922266,
-      "volume_score": 0.5579818046702475,
-      "rsi": 69.8833067184053,
-      "atr_pct": 1.4916259393742606,
-      "composite": 0.41209799665889635
+      "volatility_score": 0.5077692914441305,
+      "trend_score": 0.46049614355059865,
+      "volume_score": 0.9081398529642667,
+      "rsi": 33.918852579784904,
+      "atr_pct": 2.542324396131308,
+      "composite": 0.6537355716841254
+    },
+    {
+      "symbol": "INFY",
+      "volatility_score": 0.40405375097064816,
+      "trend_score": 0.7674410636081979,
+      "volume_score": 0.6809846598438078,
+      "rsi": 56.96456539304917,
+      "atr_pct": 2.051833067743737,
+      "composite": 0.6238423083111768
+    },
+    {
+      "symbol": "HDFCBANK",
+      "volatility_score": 0.45725527931617743,
+      "trend_score": 0.6251781026143441,
+      "volume_score": 0.6708421771180788,
+      "rsi": 37.8053358327398,
+      "atr_pct": 2.014679229281806,
+      "composite": 0.593066885426388
+    },
+    {
+      "symbol": "BAJFINANCE",
+      "volatility_score": 0.4638212291595779,
+      "trend_score": 0.2606597849922218,
+      "volume_score": 0.873740116254287,
+      "rsi": 69.5380102664414,
+      "atr_pct": 1.715520827519519,
+      "composite": 0.5668403507472548
+    },
+    {
+      "symbol": "TITAN",
+      "volatility_score": 0.6662099428586807,
+      "trend_score": 0.35076996253330517,
+      "volume_score": 0.6268937251147444,
+      "rsi": 47.23400295058,
+      "atr_pct": 1.2842087160453997,
+      "composite": 0.5558514616634935
+    },
+    {
+      "symbol": "ITC",
+      "volatility_score": 0.42490693693227455,
+      "trend_score": 0.21130955020452225,
+      "volume_score": 0.8741224713792553,
+      "rsi": 34.46806584889422,
+      "atr_pct": 3.1968298015447587,
+      "composite": 0.5405139346927412
+    },
+    {
+      "symbol": "BHARTIARTL",
+      "volatility_score": 0.8449559931352022,
+      "trend_score": 0.2277169397602363,
+      "volume_score": 0.5137192899677558,
+      "rsi": 35.992529670388656,
+      "atr_pct": 3.125352918575727,
+      "composite": 0.527289595855734
+    },
+    {
+      "symbol": "TCS",
+      "volatility_score": 0.4106701777431347,
+      "trend_score": 0.5609817930575303,
+      "volume_score": 0.5381680208799944,
+      "rsi": 66.54066423414432,
+      "atr_pct": 3.0087043988410485,
+      "composite": 0.5067627995921973
+    },
+    {
+      "symbol": "AXISBANK",
+      "volatility_score": 0.3895182819937799,
+      "trend_score": 0.6192523230295528,
+      "volume_score": 0.4854051158147402,
+      "rsi": 48.06841619477319,
+      "atr_pct": 1.5717605874115725,
+      "composite": 0.4967932278328959
+    },
+    {
+      "symbol": "SBIN",
+      "volatility_score": 0.5943374110941845,
+      "trend_score": 0.401770558433299,
+      "volume_score": 0.44103206786813753,
+      "rsi": 36.03300060798319,
+      "atr_pct": 1.9062351412257486,
+      "composite": 0.47524521800550007
     }
   ],
   "parameters": {
